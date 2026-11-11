@@ -1,0 +1,9 @@
+# Protect database configuration
+config.php
+
+# Protect uploaded files
+uploads/
+
+# Temporary files
+*.log
+.DS_Store
